@@ -1,8 +1,8 @@
 # Abdellah El Yazghi
 
-Étudiant ingénieur en 4e année (4IIR, réseaux et cybersécurité) à l'EMSI Casablanca, titulaire d'une licence en cybersécurité.
+Élève ingénieur en cybersécurité et réseaux, 4e année (4IIR) à l'EMSI Casablanca, titulaire d'une licence en cybersécurité et confiance numérique.
 
-**Je cherche un stage en cybersécurité** : Red Team / pentest, SOC ou sécurité réseau. Casablanca, hybride ou à distance.
+**Je cherche un stage de 2 mois à partir de mai 2027** : SOC, Red Team ou sécurité réseau. Maroc, France ou à distance.
 
 **[Voir mon portfolio](https://elyazghiabdellah05-code.github.io/)** : projets, rapports d'incident et CV.
 
@@ -12,21 +12,29 @@
 |---|---|---|
 | [DevSecOpsSaaS](https://github.com/elyazghiabdellah05-code/DevSecOpsSaaS) | Reçoit les scans de sécurité des pipelines CI/CD, note les vulnérabilités selon le contexte du projet et alerte le SOC. *Projet d'équipe* | ASP.NET Core, React, SQL Server, Trivy |
 | [Assas](https://github.com/elyazghiabdellah05-code/Assas) | Mini-SIEM : détecte les attaques sur un site, bloque l'IP ou suspend le compte, et résiste à la panne d'un serveur. *Projet d'équipe* | FastAPI, PostgreSQL, MongoDB, Neo4j, React |
+| [Investigation forensique](https://elyazghiabdellah05-code.github.io/#rapport) | Attaque simulée en labo : chronologie de 79 secondes, preuves hachées, 10 recommandations. *Équipe de 3* | Apache, Wireshark, Kali Linux |
+| [Sécurité SDN/Cloud (PFE)](https://elyazghiabdellah05-code.github.io/#rapport-sdn) | Attaques DoS et ARP spoofing en labo, puis HTTPS, FTPS et filtrage, avec tests avant/après. *Équipe de 3* | VMware, Suricata, iptables, POX |
 | [Tiyara](https://github.com/elyazghiabdellah05-code/Tiyara) | Application Windows qui surveille et libère la mémoire | Rust, egui |
 | [Mizane](https://github.com/elyazghiabdellah05-code/Mizane) | Application mobile de suivi nutritionnel et sportif, utilisable hors ligne. *Projet d'équipe* | React Native, Expo |
 
 ## Expérience
 
-- **Stagiaire Red Team**, LMPS Group (juillet - août 2026) : reconnaissance, analyse de la surface d'attaque, identification de vulnérabilités
-- **Support technique Help Desk**, Consort Group (septembre - octobre 2026) : diagnostic d'incidents et résolution de tickets
-- **Stagiaire réseau et infrastructure**, Guichet.ma (avril - juin 2025) : VLAN, routage inter-VLAN, ACL, base MySQL
+- **Technicien support Help Desk**, Consort Group, Rabat (septembre - octobre 2026) : diagnostic d'incidents et résolution de tickets, en support de premier niveau
+- **Stagiaire Red Team**, LMPS Group, Casablanca (juillet - août 2026) : reconnaissance, surface d'attaque, identification de vulnérabilités et comptes rendus
+- **Stagiaire réseau et infrastructure**, Guichet.ma, Casablanca (avril - juin 2025) : 4 VLAN sous Packet Tracer, routage inter-VLAN, DHCP, ACL, base MySQL
+- **Stage d'observation**, Attijariwafa bank, Casablanca (janvier 2024)
 
 ## Compétences
 
-- **Sécurité** : hacking éthique, sécurité réseau, SIEM, forensique numérique, DevSecOps
-- **Systèmes et réseaux** : Linux, TCP/IP, VLAN, ACL, virtualisation (Proxmox VE)
-- **Outils** : Docker, Git, GitHub Actions, Trivy
+- **Offensif** : Kali Linux, Nmap, Burp Suite, Metasploit, OSINT
+- **Défensif** : Suricata, Wireshark, iptables, Trivy, SIEM, analyse de logs, forensique
+- **Infrastructure** : Linux (RHEL 9), Docker, VMware, ESXi, Proxmox VE, TCP/IP, VLAN, ACL, Packet Tracer
+- **Développement** : Python, C# et .NET, SQL, JavaScript, React, PHP, Git, GitHub Actions
+
+## Langues
+
+Arabe (langue maternelle), français B2 (TCF, janvier 2026), anglais B2 (EF SET, février 2026)
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdellah-el-yazghi/)
+[Portfolio](https://elyazghiabdellah05-code.github.io/) | [LinkedIn](https://www.linkedin.com/in/abdellah-el-yazghi/) | [elyazghiabdellah05@gmail.com](mailto:elyazghiabdellah05@gmail.com)
