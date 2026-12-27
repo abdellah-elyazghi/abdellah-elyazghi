@@ -15,6 +15,7 @@
 | [Investigation forensique](https://abdellah-elyazghi.netlify.app/#rapport) | Attaque simulée en labo : chronologie de 79 secondes, preuves hachées, 10 recommandations. *Équipe de 3* | Apache, Wireshark, Kali Linux |
 | [Sécurité SDN/Cloud (PFE)](https://abdellah-elyazghi.netlify.app/#rapport-sdn) | Attaques DoS et ARP spoofing en labo, puis HTTPS, FTPS et filtrage, avec tests avant/après. *Équipe de 3* | VMware, Suricata, iptables, POX |
 | [Tiyara](https://github.com/elyazghiabdellah05-code/Tiyara) | Application Windows qui surveille et libère la mémoire | Rust, egui |
+| [Racine](https://github.com/elyazghiabdellah05-code/Racine) | Application Windows qui relie chaque dossier à son programme et trouve ce qui bloque un fichier | C#, .NET |
 | [Mizane](https://github.com/elyazghiabdellah05-code/Mizane) | Application mobile de suivi nutritionnel et sportif, utilisable hors ligne. *Projet d'équipe* | React Native, Expo |
 
 ## Expérience
