@@ -4,6 +4,8 @@
 
 **Je cherche un stage en cybersécurité** : Red Team / pentest, SOC ou sécurité réseau. Casablanca, hybride ou à distance.
 
+**[Voir mon portfolio](https://elyazghiabdellah05-code.github.io/)** : projets, rapports d'incident et CV.
+
 ## Projets
 
 | Projet | En bref | Technologies |
