@@ -12,6 +12,7 @@
 |---|---|---|
 | [DevSecOpsSaaS](https://github.com/abdellah-elyazghi/DevSecOpsSaaS) | Reçoit les scans de sécurité des pipelines CI/CD, note les vulnérabilités selon le contexte du projet et alerte le SOC. *Projet d'équipe* | ASP.NET Core, React, SQL Server, Trivy |
 | [Assas](https://github.com/abdellah-elyazghi/Assas) | Mini-SIEM : détecte les attaques sur un site, bloque l'IP ou suspend le compte, et résiste à la panne d'un serveur. *Projet d'équipe* | FastAPI, PostgreSQL, MongoDB, Neo4j, React |
+| [Sannara](https://github.com/abdellah-elyazghi/sannara) | Vérifie un lien, un SMS, un e-mail ou un fichier suspect et explique chaque preuve : 83,4 % de 10 039 liens piégés récents repérés. *Projet personnel* | ASP.NET Core, SQLite |
 | [Investigation forensique](https://abdellah-elyazghi.netlify.app/#rapport) | Attaque simulée en labo : chronologie de 79 secondes, preuves hachées, 10 recommandations. *Équipe de 3* | Apache, Wireshark, Kali Linux |
 | [Sécurité SDN/Cloud (PFE)](https://abdellah-elyazghi.netlify.app/#rapport-sdn) | Attaques DoS et ARP spoofing en labo, puis HTTPS, FTPS et filtrage, avec tests avant/après. *Équipe de 3* | VMware, Suricata, iptables, POX |
 | [Tiyara](https://github.com/abdellah-elyazghi/Tiyara) | Application Windows qui surveille et libère la mémoire | Rust, egui |
