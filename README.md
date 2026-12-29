@@ -23,7 +23,7 @@
 - **Technicien support Help Desk**, Consort Group, Rabat (septembre - octobre 2026) : diagnostic d'incidents et résolution de tickets, en support de premier niveau
 - **Stagiaire Red Team**, LMPS Group, Casablanca (juillet - août 2026) : reconnaissance, surface d'attaque, identification de vulnérabilités et comptes rendus
 - **Stagiaire réseau et infrastructure**, Guichet.ma, Casablanca (avril - juin 2025) : 4 VLAN sous Packet Tracer, routage inter-VLAN, DHCP, ACL, base MySQL
-- **Stage d'observation**, Attijariwafa bank, Casablanca (janvier 2024)
+- **Stage d'observation**, Attijariwafa bank, Casablanca (mai - juin 2024)
 
 ## Compétences
 
