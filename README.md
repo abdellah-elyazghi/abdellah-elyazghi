@@ -1,6 +1,6 @@
 # Abdellah El Yazghi
 
-Élève ingénieur en cybersécurité et réseaux, 4e année (4IIR) à l'EMSI Casablanca, titulaire d'une licence en cybersécurité et confiance numérique.
+Élève ingénieur en cybersécurité et réseaux, 4e année à l'EMSI Casablanca (Informatique et Réseaux, option Cybersécurité), titulaire d'une licence en cybersécurité et confiance numérique.
 
 **Je cherche un stage de 2 mois à partir de mai 2027** : SOC, Red Team ou sécurité réseau. Maroc, France ou à distance.
 
